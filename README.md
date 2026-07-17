@@ -137,7 +137,7 @@ After reranking, only the most relevant chunks are passed to the answer model to
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/advanced-rag-insurellm.git
+git clone  https://github.com/mohammedakram-226/advanced-rag-insurellm.git
 cd advanced-rag-insurellm
 ```
 
