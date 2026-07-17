@@ -356,7 +356,6 @@ gradio==5.50.0
 tqdm
 numpy
 
-```markdown
 This project pins Gradio to version 5.50.0 because the UI code was built for the Gradio 5 API.
 ---
 
