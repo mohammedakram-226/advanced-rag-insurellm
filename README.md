@@ -355,8 +355,10 @@ tenacity
 gradio==5.50.0
 tqdm
 numpy
+```
 
 This project pins Gradio to version 5.50.0 because the UI code was built for the Gradio 5 API.
+
 ---
 
 ## Files Not Included in Git
@@ -377,7 +379,6 @@ To recreate the vector database, run:
 ```bash
 python pro_implementation/ingest.py
 ```
-
 ---
 
 ## Future Improvements
