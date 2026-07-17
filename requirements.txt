@@ -1,0 +1,9 @@
+openai
+python-dotenv
+chromadb
+litellm
+pydantic
+tenacity
+gradio==5.50.0
+tqdm
+numpy
